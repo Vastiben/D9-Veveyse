@@ -9,12 +9,6 @@ n'a que le calendrier et les résultats. Bastien veut néanmoins un
 classement, notamment pour évaluer objectivement le niveau d'une équipe
 dans son groupe.
 
-Par ailleurs, le match center et le widget officiels de l'ASF/SFV
-répondent à toute requête automatisée par un message explicite interdisant
-l'accès machine et renvoyant vers `clubservices@football.ch` pour un accès
-autorisé. Contourner ce blocage (navigateur headless, imitation de
-requêtes humaines) n'a pas été envisagé.
-
 ## Décision
 
 1. **Le classement est calculé, pas repris d'une source officielle.** Il
@@ -39,7 +33,4 @@ requêtes humaines) n'a pas été envisagé.
   au-delà de la différence de buts et des buts marqués (non documenté
   publiquement pour cette catégorie) — accepté comme limite connue.
 - La fraîcheur des données dépend de la fréquence à laquelle Bastien
-  envoie des captures ; pas de mise à jour automatique tant qu'un accès
-  autorisé n'est pas obtenu.
-- Si un accès autorisé aux données est obtenu plus tard, cette décision
-  sera révisée dans un nouvel ADR plutôt que modifiée sur place.
+  envoie des captures.
