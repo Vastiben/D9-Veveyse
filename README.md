@@ -78,10 +78,3 @@ en vrac, chevauchements entre captures inclus. La skill
 `mettre-a-jour-classement` se déclenche automatiquement, met à jour
 le fichier de données du groupe et pousse sur `main` — la page se met à jour toute
 seule à la prochaine visite, aucune republication à faire.
-
-## Pourquoi c'est manuel
-
-L'accès automatisé au match center et au widget de l'ASF/SFV est
-explicitement interdit par la fédération (message de blocage renvoyant
-vers `clubservices@football.ch`). Ce projet ne le contourne pas — voir
-`CONTEXT.md` § Source des données.

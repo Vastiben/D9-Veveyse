@@ -12,7 +12,7 @@ Dashboards des Juniors D-9 (AFF-FFV) de Team Veveyse — Degré 2 / Groupe 8
   équipe, opportunité d'inscription en division supérieure). La page
   documente des faits — classement et scores — jamais un avis.
 - **Jamais d'accès automatisé** au match center ou au widget AFF-FFV
-  (interdit explicitement par la fédération — voir `CONTEXT.md`). Les
+  (interdit par la fédération). Les
   données arrivent uniquement par captures d'écran envoyées par Bastien.
 - Un fichier de données par groupe (`data/degre-2.json`, `data/degre-1.json`)
   = seule source de vérité, chargée par `fetch` à chaque visite — jamais de

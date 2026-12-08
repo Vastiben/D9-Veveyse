@@ -56,22 +56,6 @@ publie pas dans cette catégorie.
   équipe ou une éventuelle inscription en division supérieure — ce repo
   documente des faits, pas des avis.
 
-## Source des données — pourquoi c'est manuel
-
-Le match center (`matchcenter.aff-ffv.ch`) et le service de widgets
-(`widget.football.ch`) de l'ASF/SFV bloquent explicitement l'accès
-automatisé : une requête machine reçoit un message indiquant que l'accès
-est interdit et renvoie vers `clubservices@football.ch` pour toute demande
-d'accès aux données. Ce repo respecte cette règle — **aucun scraping,
-aucun accès programmatique**. Une personne prend toujours la capture
-d'écran ; c'est l'étape ensuite (lecture de l'image, mise à jour du
-classement) qui est automatisée.
-
-Si un accès autorisé aux données est un jour obtenu (voir la demande à
-`clubservices@football.ch`), cette contrainte disparaît et la capture
-d'écran elle-même devient inutile — à documenter dans un nouvel ADR le cas
-échéant.
-
 ## Un seul chemin de mise à jour
 
 La page est hébergée sur GitHub Pages (ADR-0004), pas sur un Artifact
